@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# Refuse a stale or unsafe push. This does not replace CI; it saves a round trip.
+set -euo pipefail
+cd "$(git rev-parse --show-toplevel)"
+
+branch="$(git rev-parse --abbrev-ref HEAD)"
+if [[ "$branch" == "main" && "${TRW_ALLOW_MAIN:-0}" != "1" ]]; then
+  printf 'pre-push: direct push to main is blocked by policy. Use a branch and a PR.\n' >&2
+  printf '          (For the initial repository seed only: TRW_ALLOW_MAIN=1 git push.)\n' >&2
+  exit 1
+fi
+
+python3 scripts/scan_secrets.py
+python3 scripts/check_repo.py
+
+if git remote get-url origin >/dev/null 2>&1; then
+  git fetch --quiet origin main || true
+  if git rev-parse --verify origin/main >/dev/null 2>&1; then
+    behind="$(git rev-list --count "HEAD..origin/main")"
+    if [[ "$behind" -gt 0 ]]; then
+      printf 'pre-push: you are %s commit(s) behind origin/main.\n' "$behind" >&2
+      printf '          Run: python3 scripts/sync.py sync\n' >&2
+      printf '          Never force-push. See sessions/CONFLICT-PLAYBOOK.md.\n' >&2
+      exit 1
+    fi
+  fi
+fi

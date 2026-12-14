@@ -1,0 +1,80 @@
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+credentials.json
+service-account*.json
+.config/
+
+# Data, embeddings, indexes, database volumes
+data/raw/
+data/processed/
+data/embeddings/
+*.fvecs
+*.ivecs
+*.bvecs
+*.hdf5
+*.npy
+*.npz
+*.faiss
+*.index
+*.sqlite
+*.db
+volumes/
+pgdata/
+qdrant_storage/
+mongo_data/
+redis_data/
+
+# Models
+models/
+*.bin
+*.safetensors
+*.gguf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Node
+node_modules/
+.next/
+
+# Build and export
+docs/report/_build/
+*.aux
+*.toc
+*.out
+*.synctex.gz
+*.docx
+*.pdf
+!figures/*.pdf
+
+# Temporary
+*.tmp
+*.temp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+*.log
+!results/**/*.log
+
+# OS / editor
+.idea/
+.vscode/
+*.code-workspace
+
+# Local tooling
+.trw/

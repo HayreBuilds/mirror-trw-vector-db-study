@@ -1,0 +1,114 @@
+# Report — structure, ownership and status
+
+Canonical chapter files live in this folder. One chapter, one file. The chapter is the unit of
+writing; the 61 components from the supplied section list are tracked below so nothing is lost.
+
+**Status marks:** `scaffold` = headings and evidence plan only · `draft` = prose exists, evidence
+incomplete · `review` = complete draft awaiting reviewer · `final` = reviewed and checked.
+**A chapter is not `final` until its reviewer signs it and every number resolves.**
+
+## Front matter
+
+| Ref | Component | Owner | Reviewer | File | Status |
+|---|---|---|---|---|---|
+| FM-01 | Title page | Y | All | `00-front-matter.md` §1 | scaffold |
+| FM-02 | Abstract | Y | H | `00-front-matter.md` §2 | scaffold |
+| FM-03 | Keywords | Y | H | `00-front-matter.md` §3 | scaffold |
+| FM-04 | Table of contents | Y | N | generated | scaffold |
+| FM-05 | List of figures and tables | N | Y | generated | scaffold |
+| FM-06 | List of abbreviations | H | B | `00-front-matter.md` §6 | scaffold |
+
+## Main body
+
+| Ref | Section | Owner | Reviewer | File | Status |
+|---|---|---|---|---|---|
+| 1 | Introduction | Y | H | `01-introduction.md` | scaffold |
+| 1.1 | Background and motivation | Y | H | `01-introduction.md` | scaffold |
+| 1.2 | Problem statement | Y | H | `01-introduction.md` | scaffold |
+| 1.3 | Aim, objectives, research questions | Y | H | `01-introduction.md` | scaffold |
+| 1.4 | Scope and limitations | Y | H | `01-introduction.md` | scaffold |
+| 1.5 | Report organization | Y | H | `01-introduction.md` | scaffold |
+| 2 | Background and related work | H | Y | `02-background.md` | scaffold |
+| 2.1 | Semantic search and vector embeddings | H | Y | `02-background.md` | scaffold |
+| 2.2 | The curse of dimensionality | H | Y | `02-background.md` | scaffold |
+| 2.3 | Similarity metrics | H | Y | `02-background.md` | scaffold |
+| 2.4 | Prior studies, benchmarks, research gap | H | Y | `02-background.md` | scaffold |
+| 3 | Overview of database technologies | H | N | `03-database-technologies.md` | scaffold |
+| 3.1 | Relational databases and vector extensions | H | N | `03-database-technologies.md` | scaffold |
+| 3.2 | NoSQL databases and vector search | H | N | `03-database-technologies.md` | scaffold |
+| 3.3 | Native vector databases and ANN libraries | H | N | `03-database-technologies.md` | scaffold |
+| 3.4 | Hybrid approaches | H | N | `03-database-technologies.md` | scaffold |
+| 3.5 | Architectural and query-model comparison | H | N | `03-database-technologies.md` | scaffold |
+| 4 | Indexing and search algorithms | B | H | `04-algorithms.md` | scaffold |
+| 4.1 | Exact search | B | H | `04-algorithms.md` | scaffold |
+| 4.2 | HNSW | B | H | `04-algorithms.md` | scaffold |
+| 4.3 | IVF and product quantization | B | H | `04-algorithms.md` | scaffold |
+| 4.4 | LSH, ScaNN and DiskANN | B | H | `04-algorithms.md` | scaffold |
+| 4.5 | Index support across systems | B | H | `04-algorithms.md` | scaffold |
+| 4.6 | Accuracy–speed–memory trade-offs | B | H | `04-algorithms.md` | scaffold |
+| 4.7 | Filtered and hybrid vector search | B | H | `04-algorithms.md` | scaffold |
+| 5 | Comparative framework and methodology | B | Y | `05-methodology.md` | scaffold |
+| 5.1 | Research design and evaluation criteria | B | Y | `05-methodology.md` | scaffold |
+| 5.2 | Systems selected and justification | B | Y | `05-methodology.md` | scaffold |
+| 5.3 | Datasets and embedding models | B | Y | `05-methodology.md` | scaffold |
+| 5.4 | Experimental setup | B | Y | `05-methodology.md` | scaffold |
+| 5.5 | Metrics and measurement procedure | B | Y | `05-methodology.md` | scaffold |
+| 5.6 | Validity controls and reproducibility | B | Y | `05-methodology.md` | scaffold |
+| 6 | Results and analysis | N | B | `06-results.md` | scaffold |
+| 6.1 | Latency, throughput and recall | N | B | `06-results.md` | scaffold |
+| 6.2 | Scalability | N | B | `06-results.md` | scaffold |
+| 6.3 | Resource usage | N | B | `06-results.md` | scaffold |
+| 6.4 | Functional and operational comparison | N | B | `06-results.md` | scaffold |
+| 6.5 | Summary table and decision matrix | N | B | `06-results.md` | scaffold |
+| 7 | Discussion | N | H | `07-discussion.md` | scaffold |
+| 7.1 | Interpretation of findings | N | H | `07-discussion.md` | scaffold |
+| 7.2 | Strengths and weaknesses by category | N | H | `07-discussion.md` | scaffold |
+| 7.3 | Use-case recommendations | N | H | `07-discussion.md` | scaffold |
+| 7.4 | Threats to validity | N | H | `07-discussion.md` | scaffold |
+| 8 | Conclusion and future work | Y | N | `08-conclusion.md` | scaffold |
+| 8.1 | Summary of contributions | Y | N | `08-conclusion.md` | scaffold |
+| 8.2 | Answers to the research questions | Y | N | `08-conclusion.md` | scaffold |
+| 8.3 | Future directions | Y | N | `08-conclusion.md` | scaffold |
+
+## Back matter
+
+| Ref | Component | Owner | Reviewer | File | Status |
+|---|---|---|---|---|---|
+| BM-01 | References | H | All | `../../sources/references.md` | draft |
+| BM-02 | Appendix A: configuration and commands | B | Y | `09-appendices.md` §A | scaffold |
+| BM-03 | Appendix B: full results and statistics | N | B | `09-appendices.md` §B | scaffold |
+| BM-04 | Appendix C: schema and query examples | H | N | `09-appendices.md` §C | scaffold |
+| BM-05 | Appendix D: reproducibility package | B | N | `09-appendices.md` §D | scaffold |
+| BM-06 | Appendix E: contributions and AI use | Y | All | `09-appendices.md` §E | scaffold |
+| BM-07 | Acknowledgments (optional) | Y | All | `09-appendices.md` §F | optional |
+| BM-08 | Glossary (optional) | H | B | `../../GLOSSARY.md` | draft |
+
+**Required:** 59; **optional:** 2. If an optional item is omitted, say so once in the front matter and
+leave the row `optional`; do not leave a broken cross-reference.
+
+## Review sign-off
+
+A reviewer writes one line per chapter. "Looks fine" is not a sign-off.
+
+| Chapter | Reviewer | Date | Result | Finding |
+|---|---|---|---|---|
+| 1 | H | | | |
+| 2 | Y | | | |
+| 3 | N | | | |
+| 4 | H | | | |
+| 5 | Y | | | |
+| 6 | B | | | |
+| 7 | H | | | |
+| 8 | N | | | |
+| Front/back matter | All | | | |
+
+## Final submission record
+
+| Item | Value |
+|---|---|
+| PDF file name | ⟦TBD — per instructor rule⟧ |
+| Submitted at | ⟦TBD⟧ |
+| Portal | ⟦TBD⟧ |
+| Confirmation | ⟦TBD — link or screenshot path outside the repo⟧ |
+| Tag | `v1.0` (after submission) |
+| Word count (body) | ⟦TBD⟧ |

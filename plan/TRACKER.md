@@ -1,0 +1,83 @@
+# TRACKER — every task, one view
+
+**Updated:** 2026-12-14 · **Sprint:** 14–20 December 2026 · **Freeze:** end of Day 4
+
+Status marks: `[ ]` free · `[~]` in progress · `[!]` blocked · `[?]` ready for review · `[x]` done · `[-]` dropped.
+
+Rules: the **Owner** is accountable for quality; the **Worker** is the person currently doing it.
+They are often the same. Anyone may help; takeover needs a reason in `DECISIONS.md` or the session
+log. Update the row in the same pull request as the work. Evidence is a path, commit, run ID or URL.
+
+| ID | Day | Task | Owner | Worker | Status | Deliverable | Evidence |
+|---|---|---|---|---|---|---|---|
+| T-001 | D1 | Repository foundation: layout, rules, tracker, sessions, checks | H | H | [~] | root files + `scripts/check_repo.py` | initial commit pending |
+| T-002 | D1 | Confirm rubric: deadline, length, template, citation style, AI policy | Y | Y | [~] | answers to Q-001…Q-004 | `DECISIONS.md` Q rows |
+| T-003 | D1 | Freeze title, aim, RQ1–RQ4 and scope | Y | Y | [~] | §1.3 and scope table | `docs/report/01-introduction.md` |
+| T-004 | D1 | Source list v1: papers, official docs, dataset pages | H | H | [x] | 31 sources with IEEE entries | `sources/references.md` |
+| T-005 | D1 | Start the verification log and evidence map | H | H | [x] | V-001…V-031, C-001…C-030 | `sources/verification-log.md` |
+| T-006 | D1 | Data provenance: SIFT1M URL, size, licence, checksum plan | B | B | [~] | `data/README.md` SIFT1M row | `data/README.md` |
+| T-007 | D1 | Data provenance: MS MARCO subset and embedding model licence | H | H | [~] | `data/README.md` MS MARCO row | `data/README.md` |
+| T-008 | D1 | Pin the Docker environment and record host facts | B | B | [ ] | `benchmark/docker-compose.yml`, `benchmark/env.lock` | — |
+| T-009 | D1 | Session tool, contribution ledger, check scripts | H | H | [x] | `scripts/session.py` + ledger | this commit |
+| T-010 | D2 | Draft Chapter 1 (five subsections) | Y | Y | [ ] | `docs/report/01-introduction.md` | — |
+| T-011 | D2 | Draft Chapter 2 (four subsections) | H | H | [ ] | `docs/report/02-background.md` | — |
+| T-012 | D2 | Draft Chapter 3 (five subsections + Table 1) | H | H | [ ] | `docs/report/03-database-technologies.md` | — |
+| T-013 | D2 | Harness skeleton: datasets, metrics, run IDs, JSONL writer | B | B | [ ] | `benchmark/run.py`, `benchmark/common.py` | — |
+| T-014 | D2 | SIFT1M loader and exact L2 ground truth | B | B | [ ] | `benchmark/datasets.py`, `scripts/make_ground_truth.py` | — |
+| T-015 | D2 | PostgreSQL + pgvector service and adapter | Y | Y | [ ] | `benchmark/adapters/pgvector_adapter.py` | — |
+| T-016 | D2 | Qdrant service and adapter | B | B | [ ] | `benchmark/adapters/qdrant_adapter.py` | — |
+| T-017 | D2 | FAISS adapter and exact baseline | B | B | [ ] | `benchmark/adapters/faiss_adapter.py` | — |
+| T-018 | D2 | Draft Chapter 4 (seven subsections) | B | B | [ ] | `docs/report/04-algorithms.md` | — |
+| T-019 | D3 | MongoDB local deployment and adapter | H | H | [ ] | `benchmark/adapters/mongodb_adapter.py` | — |
+| T-020 | D3 | Pilot SIFT10K on pgvector, Qdrant, FAISS | B | B | [ ] | pilot run IDs | `results/raw/` |
+| T-021 | D3 | Verify exact ground truth against brute force | B | B | [ ] | ground-truth check output | `results/processed/` |
+| T-022 | D3 | Draft Chapter 5 (six subsections) | B | B | [ ] | `docs/report/05-methodology.md` | — |
+| T-023 | D3 | MongoDB go/no-go decision | H | H | [ ] | D-016 with reason | `DECISIONS.md` |
+| T-024 | D4 | Pilot analysis: recall, latency, failures | N | N | [ ] | pilot tables | `results/processed/pilot.csv` |
+| T-025 | D4 | Freeze the parameter grid and tuning budget | B | B | [ ] | `benchmark/configs/grid.yaml` | — |
+| T-026 | D4 | Functional comparison matrix v1 | H | H | [ ] | Table 9 rows | `docs/report/06-results.md` |
+| T-027 | D4 | Redis 8 / Milvus documented sections (measure only if free) | N | N | [ ] | system sections | `docs/research/systems.md` |
+| T-028 | D4 | Freeze scope; record any substitution | Y | Y | [ ] | D-017 | `DECISIONS.md` |
+| T-029 | D5 | Core SIFT1M runs: pgvector, three repetitions | Y | Y | [ ] | six run IDs | `results/raw/` |
+| T-030 | D5 | Core SIFT1M runs: Qdrant, three repetitions | B | B | [ ] | six run IDs | `results/raw/` |
+| T-031 | D5 | Core SIFT1M runs: FAISS, three repetitions | B | B | [ ] | six run IDs | `results/raw/` |
+| T-032 | D5 | Core SIFT1M runs: MongoDB, if go | H | H | [ ] | six run IDs | `results/raw/` |
+| T-033 | D5 | MS MARCO 50K embedding and exact ground truth | H | H | [ ] | 384-d vectors + GT | `data/README.md` |
+| T-034 | D5 | MS MARCO core runs, if ready | N | N | [ ] | run IDs or exclusion note | `results/raw/` |
+| T-035 | D5 | Results processing pipeline: percentiles, recall, iso-recall | N | N | [ ] | `scripts/process_results.py` | — |
+| T-036 | D5 | Raw-results audit: no missing config or log | B | B | [ ] | `results/README.md` audit table | — |
+| T-037 | D6 | Draft Chapter 6 with measured results | N | N | [ ] | `docs/report/06-results.md` | — |
+| T-038 | D6 | Draft Chapter 7 (four subsections) | N | N | [ ] | `docs/report/07-discussion.md` | — |
+| T-039 | D6 | Draft Chapter 8 (three subsections) | Y | Y | [ ] | `docs/report/08-conclusion.md` | — |
+| T-040 | D6 | Abstract, keywords, title page, abbreviations | Y | Y | [ ] | `docs/report/00-front-matter.md` | — |
+| T-041 | D6 | Generate Figures 1–8 from processed data | N | N | [ ] | `figures/` + `scripts/make_figures.py` | — |
+| T-042 | D6 | Reference check: every citation resolves, every source cited | H | H | [ ] | V rows complete | `sources/verification-log.md` |
+| T-043 | D6 | Appendices A–D (config, results, queries, code map) | B | B | [ ] | `docs/report/09-appendices.md` | — |
+| T-044 | D6 | Appendix E: contribution table and AI-use statement | Y | Y | [ ] | `docs/report/09-appendices.md` §E | — |
+| T-045 | D6 | Assemble full draft v1 with cross-references | Y | Y | [ ] | `docs/report/full-draft.md` | — |
+| T-046 | D7 | Independent cross-review of all chapters | All | All | [ ] | review notes | `docs/report/README.md` |
+| T-047 | D7 | Final QA: numbers match tables, links resolve, PDF check | Y | Y | [ ] | QA checklist | `docs/report/README.md` |
+| T-048 | D7 | Submit and archive the confirmation | Y | Y | [ ] | submission receipt in `docs/report/README.md` | — |
+| T-049 | D7 | Mirror raw results and tag `v1.0` | H | H | [ ] | tag + checksums | `results/README.md` |
+
+## Ownership summary
+
+| Person | Primary tasks | Count |
+|---|---|---|
+| **Y** Yohannes | T-002, T-003, T-010, T-015, T-028, T-029, T-039, T-040, T-044, T-045, T-047, T-048 | 12 |
+| **H** Hayredin | T-001, T-004, T-005, T-007, T-009, T-011, T-012, T-019, T-023, T-026, T-032, T-033, T-042, T-049 | 14 |
+| **B** Bemnet | T-006, T-008, T-013, T-014, T-016, T-017, T-018, T-020, T-021, T-022, T-025, T-030, T-031, T-036, T-043 | 15 |
+| **N** Nahom | T-024, T-027, T-034, T-035, T-037, T-038, T-041 | 7 |
+| **All** | T-046 | 1 |
+
+Counts are a guide, not a quota. If one person is overloaded, move a task at the stand-up and record
+it; if one person is idle, take a `[ ]` task from the critical path.
+
+## Blocked and at risk
+
+| Task | Blocker | Owner | Fallback |
+|---|---|---|---|
+| T-019, T-023, T-032 | local MongoDB/`mongot` may not install | H | document MongoDB; substitute Redis 8 if it runs by D4; label the change |
+| T-033, T-034 | embedding 50K passages takes longer than expected | H | use 10K passages as a semantic example, or drop to SIFT1M only |
+| T-029–T-032 | 1M-vector runs exceed RAM/disk | B | run 250K and 500K, state the reduced scale |
+| T-002 | instructor has not answered | Y | proceed with stated assumptions, mark them in §5.4 and §7.4 |

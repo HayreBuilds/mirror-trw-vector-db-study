@@ -1,0 +1,17 @@
+# Pilot: plumbing and correctness, not study results.
+system: faiss
+dataset: sift1m
+index: hnsw
+k: 10
+metric: l2
+batch_size: 1000
+limit: 10000
+queries: 1000
+warmup: 100
+measured_queries: 1000
+repetitions: 1
+seed: 42
+params:
+  M: 16
+  efConstruction: 64
+  efSearch: 160

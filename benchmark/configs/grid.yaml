@@ -1,0 +1,49 @@
+# Pre-registered parameter grid (T-025). Frozen on Day 4 (D-017).
+# Rules: one default + at most five tuned points per system; <= 90 minutes of tuning.
+# The same budget for every system. Report default and tuned separately.
+
+pgvector_hnsw:
+  build:
+    m: [16, 32]
+    ef_construction: [64, 128]
+  query:
+    ef_search: [40, 80, 160, 320]
+
+pgvector_ivfflat:
+  build:
+    lists: [1000, 2000]
+  query:
+    probes: [1, 8, 32]
+
+qdrant_hnsw:
+  build:
+    m: [16, 32]
+    ef_construct: [64, 128]
+  query:
+    hnsw_ef: [40, 80, 160, 320]
+
+faiss_hnsw:
+  build:
+    M: [16, 32]
+    efConstruction: [64, 128]
+  query:
+    efSearch: [40, 80, 160, 320]
+
+faiss_ivfpq:
+  build:
+    nlist: [1024, 4096]
+    m: [16, 32]
+    nbits: [8]
+  query:
+    nprobe: [1, 8, 32]
+
+mongodb:
+  query:
+    numCandidates: [100, 200, 400]
+
+fixed:
+  k: [10, 100]
+  concurrency: [1, 8]
+  filter_selectivity: [0.01, 0.10, 0.50]
+  repetitions: 3
+  warmup_queries: 100

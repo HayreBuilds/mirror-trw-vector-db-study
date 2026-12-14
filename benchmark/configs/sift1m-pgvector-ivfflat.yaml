@@ -1,0 +1,13 @@
+system: pgvector
+dataset: sift1m
+index: ivfflat
+k: 10
+metric: l2
+batch_size: 1000
+warmup: 100
+measured_queries: 1000
+repetitions: 3
+seed: 42
+params:
+  lists: 1000
+  probes: 8

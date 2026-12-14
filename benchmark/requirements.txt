@@ -1,0 +1,7 @@
+numpy>=1.26,<3
+faiss-cpu==1.16.1
+psycopg[binary]>=3.2,<4
+qdrant-client>=1.12,<2
+pymongo>=4.8,<5
+PyYAML>=6,<7
+matplotlib>=3.8,<4

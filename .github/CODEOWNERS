@@ -1,0 +1,17 @@
+# Advisory code owners. Review is requested automatically, but it does not block a merge:
+# CI is the gate (CONTRIBUTING.md §6). Use this to find the right reviewer fast.
+
+*                   @Hayredin950
+/plan/              @Hayredin950 @jov1523
+/sessions/          @Hayredin950
+/contributions/     @jov1523 @Hayredin950
+/docs/report/       @jov1523 @Hayredin950 @varus860 @nahoom-sh
+/docs/research/     @Hayredin950
+/docs/methods/      @varus860 @jov1523
+/sources/           @Hayredin950 @jov1523
+/data/              @varus860 @Hayredin950
+/benchmark/         @varus860 @nahoom-sh
+/results/           @nahoom-sh @varus860
+/figures/           @nahoom-sh
+/scripts/           @Hayredin950 @varus860
+/.github/           @Hayredin950

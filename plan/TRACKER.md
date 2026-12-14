@@ -44,7 +44,7 @@ log. Update the row in the same pull request as the work. Evidence is a path, co
 | T-032 | D5 | Core SIFT1M runs: MongoDB, if go | H | H | [ ] | six run IDs | `results/raw/` |
 | T-033 | D5 | MS MARCO 50K embedding and exact ground truth | H | H | [ ] | 384-d vectors + GT | `data/README.md` |
 | T-034 | D5 | MS MARCO core runs, if ready | N | N | [ ] | run IDs or exclusion note | `results/raw/` |
-| T-035 | D5 | Results processing pipeline: percentiles, recall, iso-recall | N | N | [ ] | `scripts/process_results.py` | — |
+| T-035 | D5 | Results processing pipeline: percentiles, recall, iso-recall | N | N | [x] | `scripts/process_results.py` v2 (pure Python) | synthetic 14-run fixture outside the repo: valid/incomplete/failed/legacy headers, iso-recall and CIs checked; no real `results/raw/` yet |
 | T-036 | D5 | Raw-results audit: no missing config or log | B | B | [ ] | `results/README.md` audit table | — |
 | T-037 | D6 | Draft Chapter 6 with measured results | N | N | [ ] | `docs/report/06-results.md` | — |
 | T-038 | D6 | Draft Chapter 7 (four subsections) | N | N | [ ] | `docs/report/07-discussion.md` | — |

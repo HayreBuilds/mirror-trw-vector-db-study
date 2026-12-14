@@ -14,12 +14,14 @@ This file answers three questions only: what is **done**, what is **in progress*
 | Root layout, rules, agent checklist, glossary, tracker, session system, conflict playbook and safe-sync tool | commit `d269335` |
 | CI `check-repo` green on `main`; `main` requires a PR, a green check, 0 approvals, no force-push, no deletion | run 49244950520; branch protection API |
 | Original 21-day plan and 61-component section list archived read-only | `sources/original-brief/` |
-| Core reference set opened and metadata checked (papers + official docs) | `sources/verification-log.md` V-001…V-031 |
+| Core reference set opened and metadata checked (papers + official docs) | `sources/verification-log.md` V-001…V-036 |
 | Technical fact sheets for the candidate systems drafted from official documentation | `docs/research/systems.md` |
 | Algorithm and metric dossiers drafted from primary papers | `docs/research/algorithms.md`, `docs/research/datasets-and-metrics.md` |
 | Benchmark protocol v1 drafted (not yet piloted) | `docs/methods/benchmark-protocol.md` |
 | Redis 8 and Milvus documented coverage checked; Redis vector sets separated from Redis Search; Chapter 3 peer review signed off | `docs/research/systems.md` §4, §6; `docs/report/03-database-technologies.md`; [36]; V-036; C-051–C-052 |
 | Report chapter scaffolds created with the 61 components mapped | `docs/report/README.md` |
+| Results pipeline upgraded to the promised tables: bootstrap query-level CIs, iso-recall at 0.90/0.95, scaling and filter aggregates, input-hash manifest; pure Python, no numpy | `scripts/process_results.py`; `results/README.md`; synthetic fixture outside the repo (14 runs covering valid, incomplete, failed and legacy headers) |
+| Figure script ready for data: Figs 5, 5b, 6 and 7 from processed tables; skips empty inputs and one-point concurrency series | `scripts/make_figures.py`; `figures/README.md` |
 | CI check and secret scan implemented | `scripts/check_repo.py`, `scripts/scan_secrets.py` |
 
 > The fact sheets and dossiers are **drafts**: every fact carries a citation, but none has been
@@ -29,9 +31,10 @@ This file answers three questions only: what is **done**, what is **in progress*
 
 | Work | Worker | Where it stopped | Next action |
 |---|---|---|---|
-| Reference verification | H | 31 sources logged | review entries against the report text on D2 (T-004) |
+| Reference verification | H | 36 sources logged | review entries against the report text on D2 (T-004) |
 | System fact sheets | H | six systems drafted | add the functional comparison rows on D4 |
 | Benchmark protocol | B | v1 drafted | pilot on SIFT10K on D3 |
+| Figures | N | script ready for Figs 5–7 | generate once `results/processed/main.csv` has real runs (T-041) |
 
 ## Blocked
 

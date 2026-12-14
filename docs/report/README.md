@@ -94,7 +94,7 @@ A reviewer writes one line per chapter. "Looks fine" is not a sign-off.
 |---|---|---|---|---|
 | 1 | H | | | |
 | 2 | Y | | | |
-| 3 | N | | | |
+| 3 | N | 2026-12-14 | pass with corrections | Corrected the Redis row: vector sets are HNSW-based; FLAT, SVS-VAMANA and `FT.HYBRID` belong to Redis Search, now cited as [36] (V-036, C-051–C-052). Other claims match [17]–[35]; Table 1 remains documentation evidence, not measurement. |
 | 4 | H | | | |
 | 5 | Y | | | |
 | 6 | B | | | |

@@ -44,6 +44,7 @@ stated version; `API` = machine-readable metadata endpoint returns the stated fi
 | V-033 | [33] | PostgreSQL licence | HTTP | 200 | 2026-12-14 | PostgreSQL License, "similar to BSD or MIT"; permission to use, copy, modify and distribute |
 | V-034 | [34] | MongoDB SSPL | HTTP | 200 | 2026-12-14 | SSPL v1 text, copyright MongoDB Inc.; section 13 covers offering the program as a service |
 | V-035 | [35] | Redis licences | HTTP | 200 | 2026-12-14 | Redis Open Source 8+ tri-licensed RSALv2 / SSPLv1 / AGPLv3; 7.4 dual RSALv2/SSPLv1; ≤7.2 BSD-3 |
+| V-036 | [36] | Redis Search vector concepts | HTTP | 200 | 2026-12-14 | FLAT, HNSW and SVS-VAMANA indexes (SVS since 8.2); KNN and range queries; filters; SQ8 for HNSW since 8.12; `FT.HYBRID` fusion |
 
 ## Checks that failed or need care
 

@@ -18,6 +18,7 @@ This file answers three questions only: what is **done**, what is **in progress*
 | Technical fact sheets for the candidate systems drafted from official documentation | `docs/research/systems.md` |
 | Algorithm and metric dossiers drafted from primary papers | `docs/research/algorithms.md`, `docs/research/datasets-and-metrics.md` |
 | Benchmark protocol v1 drafted (not yet piloted) | `docs/methods/benchmark-protocol.md` |
+| Redis 8 and Milvus documented coverage checked; Redis vector sets separated from Redis Search; Chapter 3 peer review signed off | `docs/research/systems.md` §4, §6; `docs/report/03-database-technologies.md`; [36]; V-036; C-051–C-052 |
 | Report chapter scaffolds created with the 61 components mapped | `docs/report/README.md` |
 | CI check and secret scan implemented | `scripts/check_repo.py`, `scripts/scan_secrets.py` |
 

@@ -261,7 +261,7 @@ def cmd_start(args: argparse.Namespace) -> int:
             return 1
 
     path = new_session(key, task, args.goal, args.branch, args.files)
-    if row is not None:
+    if row is not None and row["status"] != "[x]":
         update_tracker(task, worker=key, status="[~]")
     print(f"Started {path.relative_to(ROOT)}")
     if row is not None and row.get("worker") not in {"", "—", "-", key, row.get("owner", "")}:
@@ -326,7 +326,7 @@ def append_ledger(row: dict[str, str]) -> None:
     header = ["date", "person", "task", "area", "minutes", "summary", "evidence", "verified_by"]
     exists = LEDGER.exists() and LEDGER.stat().st_size > 0
     with LEDGER.open("a", newline="", encoding="utf-8") as handle:
-        writer = csv.DictWriter(handle, fieldnames=header)
+        writer = csv.DictWriter(handle, fieldnames=header, lineterminator="\n")
         if not exists:
             writer.writeheader()
         writer.writerow({name: row.get(name, "") for name in header})
